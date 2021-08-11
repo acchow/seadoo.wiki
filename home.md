@@ -1,4 +1,4 @@
-<h2>**seadoo wiki for developers**</h2>
+**<h2>seadoo wiki for developers</h2>**
 
 <h3>Packages:</h3> 
 <ol>
