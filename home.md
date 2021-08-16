@@ -2,13 +2,38 @@
 
 <h3>Packages:</h3> 
 <ol>
-    <li>hashemi</li>
+    <li>
+        <a href="">
+            hashemi
+        </a>
+    </li>
     <li>p9_tools 
         <ul>
-            <li>insertion</li>
-            <li>relationship</li>
-            <li>parse</li>
+            <li>
+                <a href="https://github.com/acchow/seadoo/wiki/parse">
+                    parse
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/acchow/seadoo/wiki/relationship">
+                    relationship
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/acchow/seadoo/wiki/insertion">
+                    insertion
+                </a>
+            </li>
         </ul>
+    </li>
+</ol>
+
+<h3>Further Research & Discussion:</h3> 
+<ol>
+    <li>
+        <a href="https://github.com/acchow/seadoo/wiki/closed-world">
+            closed world assumption
+        </a>
     </li>
 </ol>
 
